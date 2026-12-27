@@ -42,3 +42,13 @@ GitHub: @mattykizzy254-cmd
 ## 📄 License
 
 This project is open for learning and educational purposes.
+## 📸 Screenshots
+
+### Youth Classification
+![Youth Result](Screenshot_20261228-012754_GitHub.jpg)
+
+### Elder Classification
+![Elder Result](Screenshot_20261228-012524_Pydroid%203.jpg)
+
+### Invalid Birth Year
+![Invalid Year](Screenshot_20261228-013245_Edge.jpg)
