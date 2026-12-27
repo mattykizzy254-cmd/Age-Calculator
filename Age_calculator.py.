@@ -1,0 +1,26 @@
+
+from datetime import date
+
+def age_calculator():
+    print("===== AGE CALCULATOR =====")
+
+    current_year = date.today().year
+
+    try:
+        birth_year = int(input("Enter your birth year: "))
+
+        age = current_year - birth_year
+
+        if age < 0:
+            print("Invalid birth year!")
+        elif age > 45:
+            print("Your age is:", age)
+            print("Classification: ELDER")
+        else:
+            print("Your age is:", age)
+            print("Classification: YOUTH")
+
+    except ValueError:
+        print("Please enter a valid year!")
+
+age_calculator()
